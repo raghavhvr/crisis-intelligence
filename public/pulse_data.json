@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-11-29T14:00:52.206475+00:00",
+  "fetched_at": "2026-11-30T16:42:12.697309+00:00",
   "dates": [
-    "Nov 22",
     "Nov 23",
     "Nov 24",
     "Nov 25",
     "Nov 26",
     "Nov 27",
     "Nov 28",
-    "Nov 29"
+    "Nov 29",
+    "Nov 30"
   ],
   "categories": {
     "escapism": {
@@ -1400,248 +1400,108 @@
   "global": {
     "wikipedia": {
       "gaming": [
-        75.2,
         74.3,
         87.8,
         92.6,
         80.4,
         100.0,
         70.4,
-        67.8
+        67.8,
+        68.3
       ],
       "streaming": [
-        86.7,
         89.4,
         91.8,
         97.2,
         90.0,
         90.7,
         74.0,
-        100.0
+        100.0,
+        84.4
       ],
       "humour": [
-        83.7,
         91.0,
         100.0,
         93.1,
         94.4,
         95.3,
         95.9,
-        86.0
+        86.0,
+        87.7
       ],
       "beauty": [
-        89.3,
         89.3,
         82.4,
         100.0,
         85.5,
         86.2,
         92.5,
-        59.7
+        59.7,
+        72.3
       ],
       "breaking_news": [
-        68.7,
         60.6,
         97.0,
         84.8,
         89.9,
         100.0,
         76.8,
-        70.7
+        70.7,
+        76.8
       ],
       "crisis_topics": [
-        59.8,
         60.9,
         68.5,
         85.9,
         100.0,
         70.7,
         70.7,
-        58.7
+        58.7,
+        81.5
       ],
       "war_news": [
-        95.0,
         93.1,
         99.0,
         93.8,
         98.3,
         100.0,
         93.8,
-        88.7
+        88.7,
+        87.6
       ],
       "flight_searches": [
-        70.7,
         60.7,
         89.3,
         100.0,
         83.5,
         97.9,
         76.0,
-        92.1
+        92.1,
+        86.4
       ],
       "fact_checking": [
-        59.4,
         65.6,
         85.4,
         100.0,
         74.0,
         79.2,
         89.6,
-        61.5
+        61.5,
+        82.3
       ],
       "social_news": [
-        52.1,
         55.9,
         80.2,
         100.0,
         85.1,
         76.3,
         73.7,
-        57.0
-      ],
-      "online_shopping": [
-        91.7,
-        100.0,
-        93.9,
-        97.2,
-        92.7,
-        89.1,
-        97.8,
-        90.7
-      ],
-      "home_improvement": [
-        2.1,
-        2.2,
-        2.0,
-        100.0,
-        2.6,
-        2.5,
-        2.8,
-        1.9
-      ],
-      "travel": [
-        67.2,
-        69.0,
-        87.7,
-        100.0,
-        82.2,
-        98.8,
-        77.6,
-        69.0
-      ],
-      "mental_health": [
-        74.6,
-        83.0,
-        85.3,
-        100.0,
-        81.5,
-        89.3,
-        66.5,
-        72.8
-      ],
-      "meditation": [
-        100.0,
-        91.3,
-        90.6,
-        87.4,
-        73.8,
-        68.6,
-        81.9,
-        86.1
-      ],
-      "fitness": [
-        84.0,
-        83.6,
-        100.0,
-        93.5,
-        89.1,
-        65.8,
-        80.4,
-        76.0
-      ],
-      "sleep": [
-        72.6,
-        77.0,
-        89.8,
-        100.0,
-        73.0,
-        97.4,
-        87.0,
-        76.2
-      ],
-      "therapy": [
-        84.7,
-        81.9,
-        96.3,
-        100.0,
-        91.2,
-        87.2,
-        89.5,
-        92.8
-      ],
-      "charity": [
-        66.4,
-        67.8,
-        100.0,
-        72.0,
-        74.8,
-        71.3,
-        65.0,
-        58.0
-      ],
-      "volunteering": [
-        63.3,
-        80.0,
-        91.7,
-        76.7,
-        68.3,
-        100.0,
-        95.0,
-        71.7
+        57.0,
+        65.8
       ]
     },
     "rss_trends": {
       "UAE": {
-        "sport_entertainment_pct": 80,
-        "crisis_pct": 0,
-        "economic_pct": 0,
-        "social_pct": 0,
-        "wellness_pct": 0,
-        "ramadan_pct": 0,
-        "top_topics": [
-          "brighton vs newcastle",
-          "sassuolo vs napoli",
-          "scotland vs argentina",
-          "\u0637\u0627\u0626\u0631\u0629",
-          "palace vs hull",
-          "sunderland vs spurs",
-          "valencia vs osasuna",
-          "sports",
-          "\u0645\u0627\u0644\u064a\u0629",
-          "udinese vs fiorentina"
-        ]
-      },
-      "KSA": {
-        "sport_entertainment_pct": 60,
-        "crisis_pct": 0,
-        "economic_pct": 0,
-        "social_pct": 0,
-        "wellness_pct": 0,
-        "ramadan_pct": 0,
-        "top_topics": [
-          "\u0628\u0631\u0627\u064a\u062a\u0648\u0646 \u0636\u062f \u0646\u064a\u0648\u0643\u0627\u0633\u0644 \u064a\u0648\u0646\u0627\u064a\u062a\u062f",
-          "brighton vs newcastle",
-          "palace vs hull",
-          "scotland vs argentina",
-          "\u0633\u0627\u0633\u0648\u0644\u0648 \u0636\u062f \u0646\u0627\u0628\u0648\u0644\u064a",
-          "sassuolo vs napoli",
-          "\u0633\u0646\u062f\u0631\u0644\u0627\u0646\u062f \u0636\u062f \u062a\u0648\u062a\u0646\u0647\u0627\u0645",
-          "sunderland vs spurs",
-          "valencia vs osasuna",
-          "\u0627\u0644\u0634\u0645\u0627\u0644 \u0636\u062f \u0627\u0644\u0631\u064a\u0627\u0646"
-        ]
-      },
-      "Kuwait": {
         "sport_entertainment_pct": 50,
         "crisis_pct": 0,
         "economic_pct": 10,
@@ -1649,61 +1509,101 @@
         "wellness_pct": 0,
         "ramadan_pct": 0,
         "top_topics": [
-          "kuwait weather",
-          "\u0623\u0646\u0635\u0627\u0631 \u0627\u0644\u0644\u0647 \u0627\u0644\u062d\u0648\u062b\u064a\u0648\u0646",
-          "everton vs liverpool",
-          "\u0625\u064a\u0641\u0631\u062a\u0648\u0646 \u0636\u062f \u0644\u064a\u0641\u0631\u0628\u0648\u0644",
-          "goa vs kerala blasters",
-          "pakistan a vs sri lanka a",
-          "england vs australia",
-          "dubai police",
-          "\u0627\u0642\u062a\u0635\u0627\u062f \u0645\u0635\u0631",
-          "weather"
+          "\u0643\u0631\u064a\u0633\u062a\u064a\u0627\u0646\u0648 \u0631\u0648\u0646\u0627\u0644\u062f\u0648",
+          "mexico u-17 vs argentina u-17",
+          "\u062c\u0648\u0632\u062a\u064a\u0628\u064a \u0636\u062f \u0637\u0631\u0627\u0628\u0632\u0648\u0646 \u0633\u0628\u0648\u0631",
+          "g\u00f6ztepe vs trabzonspor",
+          "northeast united vs punjab",
+          "abu dhabi knight riders vs mi emirates",
+          "\u09a6\u09c8\u09a8\u09bf\u0995 \u09aa\u09cd\u09b0\u09a5\u09ae \u0986\u09b2\u09cb",
+          "samsung galaxy s27 ultra",
+          "second delimitation bill, 2026",
+          "vidarbha cricket team vs kerala cricket team standings"
+        ]
+      },
+      "KSA": {
+        "sport_entertainment_pct": 50,
+        "crisis_pct": 0,
+        "economic_pct": 20,
+        "social_pct": 0,
+        "wellness_pct": 0,
+        "ramadan_pct": 0,
+        "top_topics": [
+          "\u062a\u0634\u064a\u0644\u064a \u062a\u062d\u062a 17 \u0636\u062f \u0627\u0644\u0645\u063a\u0631\u0628 \u062a\u062d\u062a 17 \u0633\u0646\u0629",
+          "jo bachay hain sang samait lo netflix",
+          "\u0627\u0644\u062c\u064a\u0634 \u0627\u0644\u0633\u0648\u062f\u0627\u0646\u064a",
+          "g\u00f6ztepe vs trabzonspor",
+          "fifa u-17 world cup",
+          "\u062c\u0648\u0632\u062a\u064a\u0628\u064a \u0636\u062f \u0637\u0631\u0627\u0628\u0632\u0648\u0646 \u0633\u0628\u0648\u0631",
+          "mexico u-17 vs argentina u-17",
+          "\u0631\u0624\u064a\u0629 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629 2030",
+          "\u0633\u0644\u0637\u0627\u0646 \u0627\u0644\u063a\u0646\u0627\u0645",
+          "abu dhabi knight riders vs mi emirates"
+        ]
+      },
+      "Kuwait": {
+        "sport_entertainment_pct": 0,
+        "crisis_pct": 0,
+        "economic_pct": 10,
+        "social_pct": 0,
+        "wellness_pct": 10,
+        "ramadan_pct": 0,
+        "top_topics": [
+          "\u062c\u0648\u0632\u062a\u064a\u0628\u064a \u0636\u062f \u0637\u0631\u0627\u0628\u0632\u0648\u0646 \u0633\u0628\u0648\u0631",
+          "\u0639\u0645\u0644\u0629 \u0631\u0642\u0645\u064a\u0629",
+          "\u0627\u0644\u062c\u0632\u0627\u0626\u0631",
+          "\u0627\u0644\u062a\u0637\u0628\u064a\u0642\u064a",
+          "\u0623\u0645\u0646",
+          "\u0639\u0637\u0644\u0629 \u0631\u0633\u0645\u064a\u0629",
+          "boeing 787 dreamliner",
+          "flight",
+          "weather",
+          "\u0d35\u0d3f\u0d2e\u0d3e\u0d28\u0d02"
         ]
       },
       "Qatar": {
-        "sport_entertainment_pct": 60,
+        "sport_entertainment_pct": 40,
         "crisis_pct": 0,
         "economic_pct": 0,
         "social_pct": 0,
         "wellness_pct": 0,
         "ramadan_pct": 0,
         "top_topics": [
-          "\u0625\u064a\u0641\u0631\u062a\u0648\u0646 \u0636\u062f \u0644\u064a\u0641\u0631\u0628\u0648\u0644",
-          "isl",
-          "everton vs liverpool",
-          "goa vs kerala blasters",
-          "pakistan a vs sri lanka a",
-          "iran vs philippines",
-          "england vs australia",
+          "\u0648\u0642\u0648\u062f",
+          "syed mushtaq ali trophy",
+          "\u0645\u0631\u0643\u0628\u0629",
           "\u0627\u0644\u0637\u0642\u0633",
-          "\u0d38\u0d4d\u0d35\u0d30\u0d4d\u0d23\u0d02",
-          "\u0627\u0630\u0627\u0646 \u0627\u0644\u0645\u063a\u0631\u0628"
+          "weather",
+          "\u0633\u0644\u0627\u062d \u0646\u0648\u0648\u064a",
+          "esporte clube vit\u00f3ria vs santos fc standings",
+          "como 1907 vs juventus fc standings",
+          "como vs juventus",
+          "dortmund vs leverkusen"
         ]
       }
     },
     "twitch": {
-      "total_viewers": 15136,
+      "total_viewers": 14770,
       "top_games": [
         {
           "name": "Knight Online",
-          "viewers": 6016
-        },
-        {
-          "name": "Marvel Rivals",
-          "viewers": 1460
-        },
-        {
-          "name": "Rise Online",
-          "viewers": 1195
-        },
-        {
-          "name": "Just Chatting",
-          "viewers": 788
+          "viewers": 4831
         },
         {
           "name": "VALORANT",
-          "viewers": 702
+          "viewers": 1828
+        },
+        {
+          "name": "Rise Online",
+          "viewers": 1393
+        },
+        {
+          "name": "Arena Breakout: Infinite",
+          "viewers": 737
+        },
+        {
+          "name": "Just Chatting",
+          "viewers": 699
         }
       ]
     }
