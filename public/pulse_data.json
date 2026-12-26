@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-25T11:59:36.939047+00:00",
+  "fetched_at": "2026-12-26T11:30:56.986115+00:00",
   "dates": [
-    "Dec 18",
     "Dec 19",
     "Dec 20",
     "Dec 21",
     "Dec 22",
     "Dec 23",
     "Dec 24",
-    "Dec 25"
+    "Dec 25",
+    "Dec 26"
   ],
   "categories": {
     "escapism": {
@@ -1400,145 +1400,245 @@
   "global": {
     "wikipedia": {
       "gaming": [
-        39.1,
         35.8,
         100.0,
         89.7,
         66.1,
         46.1,
         52.3,
-        65.2
+        65.2,
+        57.0
       ],
       "streaming": [
+        98.0,
+        99.3,
+        96.7,
+        96.5,
         100.0,
-        81.9,
-        83.0,
-        80.8,
-        80.7,
-        83.6,
-        80.8,
-        74.7
+        96.7,
+        89.3,
+        91.0
       ],
       "humour": [
-        96.2,
         100.0,
         81.7,
         91.3,
         100.0,
         97.9,
         82.8,
-        85.5
+        85.5,
+        94.5
       ],
       "beauty": [
-        90.3,
         75.8,
         53.3,
         59.4,
         100.0,
         73.3,
         80.6,
+        75.8,
         75.8
       ],
       "breaking_news": [
-        47.4,
         56.5,
         43.5,
         58.4,
         69.5,
         74.0,
         100.0,
-        55.8
+        55.8,
+        70.8
       ],
       "crisis_topics": [
         100.0,
-        96.7,
-        65.6,
-        72.2,
-        62.2,
-        58.9,
-        84.4,
-        72.2
+        67.8,
+        74.7,
+        64.4,
+        60.9,
+        87.4,
+        74.7,
+        85.1
       ],
       "war_news": [
-        100.0,
-        86.4,
-        88.5,
-        92.9,
-        92.8,
-        77.0,
-        87.4,
-        83.3
+        64.6,
+        66.1,
+        69.4,
+        69.3,
+        57.5,
+        65.3,
+        62.3,
+        100.0
       ],
       "flight_searches": [
-        63.5,
         52.7,
         61.7,
         55.4,
         89.5,
         100.0,
         62.6,
-        64.7
+        64.7,
+        59.0
       ],
       "fact_checking": [
-        78.9,
         82.9,
         84.2,
         59.2,
         90.8,
         88.2,
         100.0,
-        81.6
+        81.6,
+        93.4
       ],
       "social_news": [
-        94.6,
         100.0,
         59.5,
         60.3,
         72.3,
         84.4,
         73.8,
-        67.7
+        67.7,
+        58.9
+      ],
+      "price_comparison": [
+        85.7,
+        28.6,
+        42.9,
+        14.3,
+        100.0,
+        42.9,
+        71.4,
+        42.9
+      ],
+      "discounts": [
+        60.0,
+        65.0,
+        42.5,
+        50.0,
+        95.0,
+        100.0,
+        90.0,
+        80.0
+      ],
+      "budgeting": [
+        100.0,
+        85.4,
+        49.2,
+        66.2,
+        81.5,
+        77.7,
+        67.7,
+        71.5
+      ],
+      "inflation": [
+        90.6,
+        94.7,
+        89.8,
+        82.7,
+        86.8,
+        99.2,
+        90.8,
+        100.0
+      ],
+      "panic_buying": [
+        100.0,
+        64.9,
+        61.4,
+        54.4,
+        73.7,
+        70.2,
+        70.2,
+        77.2
+      ],
+      "panic_selling": [
+        0.0,
+        0.0,
+        50.0,
+        100.0,
+        25.0,
+        25.0,
+        0.0,
+        25.0
+      ],
+      "food_delivery": [
+        100.0,
+        62.8,
+        89.5,
+        96.5,
+        72.1,
+        58.1,
+        67.4,
+        64.0
+      ],
+      "online_shopping": [
+        100.0,
+        74.9,
+        71.4,
+        62.3,
+        75.8,
+        87.0,
+        74.0,
+        77.9
+      ],
+      "home_improvement": [
+        1.4,
+        1.5,
+        0.8,
+        1.0,
+        100.0,
+        0.7,
+        0.6,
+        0.9
+      ],
+      "travel": [
+        100.0,
+        49.9,
+        60.8,
+        59.6,
+        62.0,
+        51.3,
+        57.4,
+        46.5
       ]
     },
     "rss_trends": {
       "UAE": {
-        "sport_entertainment_pct": 30,
+        "sport_entertainment_pct": 40,
         "crisis_pct": 10,
-        "economic_pct": 20,
-        "social_pct": 0,
+        "economic_pct": 0,
+        "social_pct": 10,
         "wellness_pct": 0,
         "ramadan_pct": 0,
         "top_topics": [
-          "tailgating",
-          "iraq",
-          "\u0627\u0644\u0646\u0627\u062f\u064a \u0627\u0644\u0623\u0647\u0644\u064a \u0627\u0644\u0633\u0639\u0648\u062f\u064a \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645",
-          "2027 school changes united arab emirates",
-          "irandu vaanam movie",
-          "banking cyber attack",
-          "mahadev betting app case",
-          "harry potter series",
-          "\u0d05\u0d35\u0d27\u0d3f",
-          "\u0d38\u0d2e\u0d40\u0d30\u0d4d \u0d31\u0d3f\u0d38\u0d4d\u0d35\u0d3f"
+          "sydney sixers vs brisbane heat standings",
+          "big bash league",
+          "liwa festival",
+          "mohammed bin salman al saud",
+          "shah rukh khan",
+          "clarence munyai",
+          "jofra archer",
+          "south africa vs england",
+          "artificial intelligence",
+          "passport fraud"
         ]
       },
       "KSA": {
-        "sport_entertainment_pct": 0,
-        "crisis_pct": 0,
+        "sport_entertainment_pct": 10,
+        "crisis_pct": 10,
         "economic_pct": 0,
         "social_pct": 0,
         "wellness_pct": 0,
         "ramadan_pct": 0,
         "top_topics": [
-          "\u0645\u0633\u064a\u0631\u0629",
-          "\u0645\u062d\u0645\u062f \u0628\u0633\u0627\u0645",
-          "\u0633\u062c\u0646",
-          "\u0627\u0644\u0646\u0641\u0637 \u0641\u064a \u0625\u064a\u0631\u0627\u0646",
-          "\u0645\u0646\u062d\u0629 \u062f\u0631\u0627\u0633\u064a\u0629",
-          "\u0639\u0644\u064a \u0641\u0627\u0644\u062d \u0627\u0644\u0632\u064a\u062f\u064a",
-          "etihad airways",
-          "\u0642\u0628\u0648\u0644",
-          "\u0646\u0627\u062f\u064a \u0627\u0644\u0648\u0635\u0644",
-          "\u0645\u0646\u0637\u0642\u0629 \u0639\u0633\u064a\u0631"
+          "\u0627\u0644\u0639\u0631\u0627\u0642",
+          "sydney sixers vs brisbane heat standings",
+          "\u062a\u0632\u064a\u064a\u0641",
+          "mohammed bin salman al saud",
+          "\u0627\u064a\u062c\u0627\u0631",
+          "\u062c\u0648\u0628\u0631",
+          "\u0639\u0644\u0645 \u0627\u0644\u0623\u0631\u0635\u0627\u062f \u0627\u0644\u062c\u0648\u064a\u0629",
+          "marques ackerman",
+          "\u0645\u062a\u062d\u0648\u0631",
+          "\u09b6\u09c7\u0996 \u09b9\u09be\u09b8\u09bf\u09a8\u09be"
         ]
       },
       "Kuwait": {
@@ -1549,16 +1649,16 @@
         "wellness_pct": 0,
         "ramadan_pct": 0,
         "top_topics": [
-          "sabah al salem",
-          "\u0623\u0648\u0631\u064a\u062f\u0648",
-          "kuwait times",
-          "whatsapp",
-          "\u0627\u0644\u0643\u0648\u064a\u062a",
-          "\u0627\u0644\u0647\u064a\u0626\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u0642\u0648\u0649 \u0627\u0644\u0639\u0627\u0645\u0644\u0629",
-          "\u062a\u0631\u062a\u064a\u0628\u0627\u062a \u0646\u0627\u062f\u064a \u0633\u064a\u0631\u0627\u0645\u064a\u0643\u0627 \u0643\u0644\u064a\u0648\u0628\u0627\u062a\u0631\u0627 \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645 \u2013 \u0627\u0644\u0646\u0627\u062f\u0649 \u0627\u0644\u0627\u0647\u0644\u0649",
-          "contract",
-          "\u0637\u064a\u0631\u0627\u0646 \u0627\u0644\u062c\u0632\u064a\u0631\u0629",
-          "\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0645\u0635\u0631\u064a"
+          "south africa vs england",
+          "\u0645\u062d\u0645\u062f \u0628\u0646 \u0633\u0644\u0645\u0627\u0646",
+          "oppo a7",
+          "\u062a\u0639\u0627\u0637\u064a \u0627\u0644\u0645\u062e\u062f\u0631\u0627\u062a",
+          "sahel",
+          "iraq",
+          "australia vs new zealand",
+          "\u0627\u0639\u062a\u0631\u0627\u0636",
+          "\u062e\u0627\u062f\u0645 \u0627\u0644\u062d\u0631\u0645\u064a\u0646 \u0627\u0644\u0634\u0631\u064a\u0641\u064a\u0646",
+          "zain"
         ]
       },
       "Qatar": {
@@ -1569,41 +1669,41 @@
         "wellness_pct": 0,
         "ramadan_pct": 0,
         "top_topics": [
-          "\u0627\u0644\u0646\u0627\u062f\u064a \u0627\u0644\u0623\u0647\u0644\u064a \u0627\u0644\u0633\u0639\u0648\u062f\u064a \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645",
-          "qatar",
-          "ceramica cleopatra vs al ahly",
-          "\u0633\u064a\u0631\u0627\u0645\u064a\u0643\u0627 \u0643\u0644\u064a\u0648\u0628\u0627\u062a\u0631\u0627 \u0636\u062f \u0627\u0644\u0623\u0647\u0644\u064a",
-          "trabzonspor vs sebat gen\u00e7likspor",
-          "\u0637\u0631\u0627\u0628\u0632\u0648\u0646 \u0633\u0628\u0648\u0631 \u0636\u062f sebat gen\u00e7likspor",
-          "christmas",
-          "kamindu mendis",
-          "lahiru udara",
-          "vijayakanth viyaskanth"
+          "mohamed bin zayed al nahyan",
+          "south africa vs england",
+          "oppo a7",
+          "pakistan",
+          "australia vs new zealand",
+          "irandu vaanam movie",
+          "road safety",
+          "gold",
+          "israel",
+          "\u0627\u0630\u0627\u0646 \u0627\u0644\u0645\u063a\u0631\u0628"
         ]
       }
     },
     "twitch": {
-      "total_viewers": 7362,
+      "total_viewers": 8725,
       "top_games": [
         {
           "name": "Knight Online",
-          "viewers": 2288
+          "viewers": 2295
         },
         {
           "name": "Rise Online World",
-          "viewers": 645
-        },
-        {
-          "name": "Just Chatting",
-          "viewers": 596
+          "viewers": 988
         },
         {
           "name": "VALORANT",
-          "viewers": 541
+          "viewers": 839
         },
         {
-          "name": "ROB RUN",
-          "viewers": 462
+          "name": "Metin2",
+          "viewers": 664
+        },
+        {
+          "name": "Chess",
+          "viewers": 588
         }
       ]
     }
@@ -1641,34 +1741,34 @@
         "community": 46
       },
       "KSA": {
-        "gaming": 29,
-        "streaming": 29,
-        "humour": 29,
-        "beauty": 29,
-        "breaking_news": 29,
-        "crisis_topics": 29,
-        "war_news": 29,
-        "flight_searches": 29,
-        "fact_checking": 29,
-        "social_news": 29,
-        "price_comparison": 29,
-        "discounts": 29,
-        "budgeting": 29,
-        "inflation": 29,
-        "panic_buying": 29,
-        "panic_selling": 29,
-        "food_delivery": 29,
-        "online_shopping": 29,
-        "home_improvement": 29,
-        "travel": 29,
-        "mental_health": 29,
-        "meditation": 29,
-        "fitness": 29,
-        "sleep": 29,
-        "therapy": 29,
-        "charity": 29,
-        "volunteering": 29,
-        "community": 29
+        "gaming": 28,
+        "streaming": 28,
+        "humour": 28,
+        "beauty": 28,
+        "breaking_news": 28,
+        "crisis_topics": 28,
+        "war_news": 28,
+        "flight_searches": 28,
+        "fact_checking": 28,
+        "social_news": 28,
+        "price_comparison": 28,
+        "discounts": 28,
+        "budgeting": 28,
+        "inflation": 28,
+        "panic_buying": 28,
+        "panic_selling": 28,
+        "food_delivery": 28,
+        "online_shopping": 28,
+        "home_improvement": 28,
+        "travel": 28,
+        "mental_health": 28,
+        "meditation": 28,
+        "fitness": 28,
+        "sleep": 28,
+        "therapy": 28,
+        "charity": 28,
+        "volunteering": 28,
+        "community": 28
       },
       "Kuwait": {
         "gaming": 4,
@@ -1701,65 +1801,65 @@
         "community": 4
       },
       "Qatar": {
-        "gaming": 10,
-        "streaming": 10,
-        "humour": 10,
-        "beauty": 10,
-        "breaking_news": 10,
-        "crisis_topics": 10,
-        "war_news": 10,
-        "flight_searches": 10,
-        "fact_checking": 10,
-        "social_news": 10,
-        "price_comparison": 10,
-        "discounts": 10,
-        "budgeting": 10,
-        "inflation": 10,
-        "panic_buying": 10,
-        "panic_selling": 10,
-        "food_delivery": 10,
-        "online_shopping": 10,
-        "home_improvement": 10,
-        "travel": 10,
-        "mental_health": 10,
-        "meditation": 10,
-        "fitness": 10,
-        "sleep": 10,
-        "therapy": 10,
-        "charity": 10,
-        "volunteering": 10,
-        "community": 10
+        "gaming": 8,
+        "streaming": 8,
+        "humour": 8,
+        "beauty": 8,
+        "breaking_news": 8,
+        "crisis_topics": 8,
+        "war_news": 8,
+        "flight_searches": 8,
+        "fact_checking": 8,
+        "social_news": 8,
+        "price_comparison": 8,
+        "discounts": 8,
+        "budgeting": 8,
+        "inflation": 8,
+        "panic_buying": 8,
+        "panic_selling": 8,
+        "food_delivery": 8,
+        "online_shopping": 8,
+        "home_improvement": 8,
+        "travel": 8,
+        "mental_health": 8,
+        "meditation": 8,
+        "fitness": 8,
+        "sleep": 8,
+        "therapy": 8,
+        "charity": 8,
+        "volunteering": 8,
+        "community": 8
       }
     },
     "newsapi_global": {
-      "gaming": 89,
-      "streaming": 89,
-      "humour": 89,
-      "beauty": 89,
-      "breaking_news": 89,
-      "crisis_topics": 89,
-      "war_news": 89,
-      "flight_searches": 89,
-      "fact_checking": 89,
-      "social_news": 89,
-      "price_comparison": 89,
-      "discounts": 89,
-      "budgeting": 89,
-      "inflation": 89,
-      "panic_buying": 89,
-      "panic_selling": 89,
-      "food_delivery": 89,
-      "online_shopping": 89,
-      "home_improvement": 89,
-      "travel": 89,
-      "mental_health": 89,
-      "meditation": 89,
-      "fitness": 89,
-      "sleep": 89,
-      "therapy": 89,
-      "charity": 89,
-      "volunteering": 89,
-      "community": 89
+      "gaming": 86,
+      "streaming": 86,
+      "humour": 86,
+      "beauty": 86,
+      "breaking_news": 86,
+      "crisis_topics": 86,
+      "war_news": 86,
+      "flight_searches": 86,
+      "fact_checking": 86,
+      "social_news": 86,
+      "price_comparison": 86,
+      "discounts": 86,
+      "budgeting": 86,
+      "inflation": 86,
+      "panic_buying": 86,
+      "panic_selling": 86,
+      "food_delivery": 86,
+      "online_shopping": 86,
+      "home_improvement": 86,
+      "travel": 86,
+      "mental_health": 86,
+      "meditation": 86,
+      "fitness": 86,
+      "sleep": 86,
+      "therapy": 86,
+      "charity": 86,
+      "volunteering": 86,
+      "community": 86
     },
     "guardian": {
       "gaming": 0,
